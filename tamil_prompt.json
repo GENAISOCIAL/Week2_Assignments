@@ -1,0 +1,22 @@
+{
+  "subject": "A young Tamil woman in her 20s wearing a deep maroon Kanchipuram silk saree with gold zari checks, jasmine flowers in her hair, standing in a Chettinad courtyard",
+  "setting": {
+    "place": "Chettinad, Karaikudi, Tamil Nadu",
+    "architecture": "Chettinad mansion courtyard with Athangudi tiles, teak pillars, and carved wooden doors",
+    "era": "Present day, traditional",
+    "occasion": "Margazhi morning, before sunrise kolam ritual",
+    "time_of_day": "Early morning, first light"
+  },
+  "action": "Drawing a white kolam with rice flour on the courtyard floor, holding a small bowl of kolam powder",
+  "lighting": "Soft blue dawn light mixed with warm oil lamp glow from the thinnai",
+  "camera": {
+    "shot": "Wide shot",
+    "lens": "35mm",
+    "angle": "Eye-level"
+  },
+  "palette": ["Deep maroon", "Gold zari", "White kolam", "Teak brown", "Soft dawn blue"],
+  "style": "Photorealistic, cinematic, culturally authentic Tamil Nadu, natural skin texture, no over-glamour",
+  "aspect_ratio": "4:5",
+  "avoid": ["Generic Indian look", "North Indian lehenga", "Bollywood style makeup", "Modern apartment background", "Neon colours", "Cartoon look", "Extra fingers", "Distorted face"]
+}
+
